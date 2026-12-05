@@ -2,8 +2,8 @@ log:
   level: WARN
 
 api:
-  insecure: true
-  dashboard: true
+  insecure: false
+  dashboard: false
 
 tls:
   options:
